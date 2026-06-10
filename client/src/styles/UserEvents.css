@@ -1,0 +1,15 @@
+#custom-input {
+    color: #4a5a5b; /* Custom text color */
+    border: 1px solid #ccc; /* Optional: Border styling */
+    padding: 8px;
+    border-radius: 5px;
+}
+#custom-input::placeholder {
+    color: #4a5a5b; 
+}
+#card:hover{
+    background-color: #aabbbd;
+}
+#applybtn{
+    color: #111827;
+}

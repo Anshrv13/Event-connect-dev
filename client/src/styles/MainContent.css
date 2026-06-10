@@ -1,0 +1,92 @@
+.main-box {
+  width: 80%; /* Adjust as needed */
+  max-width: 1000px; /* Prevents it from being too wide */
+  margin: auto; /* Centers horizontally */
+  padding: 20px;
+  background: #ffffff; /* White background */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15); /* 3D shadow effect */
+  text-align: center; /* Center text inside */
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%); /* Centers it vertically */
+}
+
+/* If the height is causing an issue, use flexbox */
+.main-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+  height: 100vh; /* Full height of viewport */
+  padding: 20px; /* Prevents touching edges */
+  background: #f5f5f5; /* Light grey background */
+}
+
+ 
+ /* --- MAIN BOX WRAPPER --- */
+ /* .main-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+  }  */
+  
+  /* --- TITLE STYLING --- */
+  .main-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  /* --- CARD STYLE FOR CONTENT --- */
+  .card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+  }
+  
+  /* --- TABLE STYLING --- */
+  .styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  
+  .styled-table th, .styled-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* --- HEADER STYLE --- */
+  .styled-table th {
+    background: #2c3e50;
+    color: white;
+  }
+  
+  /* --- ROW HOVER EFFECT --- */
+  .styled-table tr:hover {
+    background: #e9ecef;
+  }
+  
+  /* --- STATUS COLORS --- */
+  .active {
+    color: green;
+    font-weight: bold;
+  }
+  
+  .upcoming {
+    color: orange;
+    font-weight: bold;
+  }
+  
+  .completed {
+    color: gray;
+    font-weight: bold;
+  }
+  

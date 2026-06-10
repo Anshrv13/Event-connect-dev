@@ -1,0 +1,88 @@
+footer {
+    background-color: #111827; /* Deep Blue */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+  }
+  
+  footer .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 20px;
+  }
+  
+  footer .footer-logo h3 {
+    font-size: 1.8rem;
+    color: #fcf3d7; /* Light color */
+  }
+  
+  footer .footer-logo p {
+    font-size: 1rem;
+    color: #9ca3af; /* Light grey */
+  }
+  
+  footer .footer-links h4 {
+    color: #fcf3d7; /* Light color */
+  }
+  
+  footer .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  footer .footer-links ul li a {
+    text-decoration: none;
+    color: #9ca3af;
+    transition: color 0.3s;
+  }
+  
+  footer .footer-links ul li a:hover {
+    color: #fff; /* Hover color */
+  }
+  
+  footer .footer-newsletter h4 {
+    color: #fcf3d7; /* Light color */
+  }
+  
+  footer .footer-newsletter input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #9ca3af;
+    margin-right: 10px;
+  }
+  
+  footer .footer-newsletter button {
+    padding: 10px 15px;
+    background-color: #4a5a5b; /* Darker color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  footer .footer-newsletter button:hover {
+    background-color: #3a4b4c; /* Darker shade */
+  }
+  
+  footer .footer-social a {
+    color: #9ca3af;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  footer .footer-social a:hover {
+    color: #fff;
+  }
+  
+  footer .footer-divider {
+    border: 1px solid #9ca3af;
+    margin: 20px 0;
+  }
+  
+  footer .footer-copy {
+    color: #9ca3af; /* Light grey */
+    font-size: 0.9rem;
+  }
+  
